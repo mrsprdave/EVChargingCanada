@@ -133,6 +133,13 @@
       { "max": null, "rate": 12 }
     ],
    "Tier 1":"12¢", "End":"N/A", "Tier 2":"12¢", "Payout":"qtrly", "Charger":"Autel", "Cost":"600", "CostNote":"Autel", "Prov":"NL"},
+     {"Name":"KENI Privilege", "PageUrl":"keni-privilege.html",
+       "tiers": [
+      { "max": null, "rate": 13 }
+    ],
+   "note":"Rewards start Jan. 1st",
+   "Tier 1":"13¢", "End":"N/A", "Tier 2":"13¢", "Payout":"ann.", "Charger":"Buy", "Prov":"all"},
+  
   {"Name":"Listo", "PageUrl":"listo.html",
    "tiers": [
       { "max": null, "rate": 2 }
