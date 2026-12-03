@@ -132,7 +132,8 @@
    "tiers": [
       { "max": null, "rate": 12 }
     ],
-   "Tier 1":"12¢", "End":"N/A", "Tier 2":"12¢", "Payout":"qtrly", "Charger":"Autel", "Cost":"600", "CostNote":"Autel", "Prov":"NL ON BC"},
+	"note":"Autel EVSE only",
+   "Tier 1":"12¢", "End":"N/A", "Tier 2":"12¢", "Payout":"qtrly", "Charger":"OCPP", "Cost":"600", "CostNote":"Autel", "Prov":"NL ON BC"},
      {"Name":"KENI Privilege", "PageUrl":"keni-privilege.html",
        "tiers": [
       { "max": null, "rate": 13 }
