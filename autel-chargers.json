@@ -5,13 +5,12 @@
     "maxKw": 9.6,
     "maxAmps": 40,
     "installation": "Plug-in (NEMA 14-50)",
-    "wiredComms": "None",
     "hasEthernet": false,
     "loadManagement": "None (Panel ALM)",
     "loadManagementFilter": "None",
     "warrantyYears": 3,
     "priceCad": 569,
-    "note": "Entry plug-in option; Wi-Fi & Bluetooth only",
+    "note": "Entry plug-in option; 25 ft cable",
     "url": "https://store.autelenergy.com/en-ca/products/ac-lite-home-40a-ev-charger-ca"
   },
   {
@@ -20,13 +19,12 @@
     "maxKw": 12.0,
     "maxAmps": 50,
     "installation": "Hardwired",
-    "wiredComms": "Ethernet, RS485",
     "hasEthernet": true,
     "loadManagement": "ALM Capable (External Meter + CTs)",
     "loadManagementFilter": "ALM Capable (Add-on)",
     "warrantyYears": 3,
     "priceCad": 579,
-    "note": "Supports ALM via external RS485 meter + CTs",
+    "note": "Supports ALM via external meter + CTs",
     "url": "https://store.autelenergy.com/en-ca"
   },
   {
@@ -35,13 +33,12 @@
     "maxKw": 12.0,
     "maxAmps": 50,
     "installation": "Hardwired",
-    "wiredComms": "Ethernet, RS485",
     "hasEthernet": true,
     "loadManagement": "ALM Capable (External Meter + CTs)",
     "loadManagementFilter": "ALM Capable (Add-on)",
     "warrantyYears": 3,
     "priceCad": 780,
-    "note": "Native NACS plug; ALM via external RS485 meter + CTs",
+    "note": "Native NACS plug; ALM via external meter + CTs",
     "url": "https://store.autelenergy.com/en-ca"
   },
   {
@@ -50,13 +47,12 @@
     "maxKw": 12.0,
     "maxAmps": 50,
     "installation": "Hardwired",
-    "wiredComms": "Ethernet, RS485",
     "hasEthernet": true,
     "loadManagement": "ALM Capable (External Meter + CTs)",
     "loadManagementFilter": "ALM Capable (Add-on)",
     "warrantyYears": 3,
     "priceCad": 712,
-    "note": "Includes built-in front holster; ALM via RS485 meter + CTs",
+    "note": "Includes built-in front holster; ALM via external meter + CTs",
     "url": "https://store.autelenergy.com/en-ca"
   },
   {
@@ -65,13 +61,12 @@
     "maxKw": 12.0,
     "maxAmps": 50,
     "installation": "Hardwired",
-    "wiredComms": "RS485 (No Ethernet)",
     "hasEthernet": false,
     "loadManagement": "ALM Capable (External Meter + CTs)",
     "loadManagementFilter": "ALM Capable (Add-on)",
     "warrantyYears": 5,
     "priceCad": 609,
-    "note": "Compact housing; 5-year warranty; Wi-Fi/BT + RS485",
+    "note": "Compact housing; 5-year warranty",
     "url": "https://store.autelenergy.com/en-ca"
   },
   {
@@ -80,7 +75,6 @@
     "maxKw": 12.0,
     "maxAmps": 50,
     "installation": "Hardwired",
-    "wiredComms": "RS485 (No Ethernet)",
     "hasEthernet": false,
     "loadManagement": "Built-in ALM (Dual CTs Included)",
     "loadManagementFilter": "Built-in ALM",
@@ -95,7 +89,6 @@
     "maxKw": 12.0,
     "maxAmps": 50,
     "installation": "Hardwired",
-    "wiredComms": "RS485 (No Ethernet)",
     "hasEthernet": false,
     "loadManagement": "Built-in ALM (Dual CTs Included)",
     "loadManagementFilter": "Built-in ALM",
@@ -110,13 +103,12 @@
     "maxKw": 19.2,
     "maxAmps": 80,
     "installation": "Hardwired",
-    "wiredComms": "Ethernet, RS485",
     "hasEthernet": true,
     "loadManagement": "ALM Capable (External Meter + CTs)",
     "loadManagementFilter": "ALM Capable (Add-on)",
     "warrantyYears": 5,
     "priceCad": 1199,
-    "note": "Requires 100A circuit; ALM via external RS485 meter + CTs",
+    "note": "Requires 100A circuit; ALM via external meter + CTs",
     "url": "https://store.autelenergy.com/en-ca/products/ac-pro-80a-19-2kw-residential-ev-charger-canada"
   }
 ]
