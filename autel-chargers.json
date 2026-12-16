@@ -1,0 +1,98 @@
+[
+  {
+    "model": "AC Lite Home 40A",
+    "plug": "J1772",
+    "maxAmps": 40,
+    "maxKw": 9.6,
+    "installation": "Plug-in (NEMA 14-50)",
+    "loadManagement": "None",
+    "warrantyYears": 3,
+    "priceCad": 600,
+    "note": "Entry plug-in option; 25 ft cable",
+    "url": "https://store.autelenergy.com/en-ca"
+  },
+  {
+    "model": "AC Lite Home 50A (J1772)",
+    "plug": "J1772",
+    "maxAmps": 50,
+    "maxKw": 12.0,
+    "installation": "Hardwired",
+    "loadManagement": "None",
+    "warrantyYears": 3,
+    "priceCad": 579,
+    "note": "Hardwired 12 kW; 25 ft cable",
+    "url": "https://store.autelenergy.com/en-ca"
+  },
+  {
+    "model": "AC Lite Home 50A (NACS)",
+    "plug": "NACS",
+    "maxAmps": 50,
+    "maxKw": 12.0,
+    "installation": "Hardwired",
+    "loadManagement": "None",
+    "warrantyYears": 3,
+    "priceCad": 780,
+    "note": "Hardwired 12 kW native NACS; 25 ft cable",
+    "url": "https://store.autelenergy.com/en-ca"
+  },
+  {
+    "model": "MaxiCharger Elite 50A",
+    "plug": "J1772",
+    "maxAmps": 50,
+    "maxKw": 12.0,
+    "installation": "Hardwired",
+    "loadManagement": "None",
+    "warrantyYears": 3,
+    "priceCad": 712,
+    "note": "Includes built-in front holster; 25 ft cable",
+    "url": "https://store.autelenergy.com/en-ca"
+  },
+  {
+    "model": "AC Single Charger 50A",
+    "plug": "J1772",
+    "maxAmps": 50,
+    "maxKw": 12.0,
+    "installation": "Hardwired",
+    "loadManagement": "None",
+    "warrantyYears": 5,
+    "priceCad": 609,
+    "note": "Compact housing; 5-year warranty",
+    "url": "https://store.autelenergy.com/en-ca"
+  },
+  {
+    "model": "AC Single LoadAware 50A (J1772)",
+    "plug": "J1772",
+    "maxAmps": 50,
+    "maxKw": 12.0,
+    "installation": "Hardwired",
+    "loadManagement": "Built-in (CT)",
+    "warrantyYears": 5,
+    "priceCad": 839,
+    "note": "Wired CT sensors for load management; pre-order ships Jan 15, 2027",
+    "url": "https://store.autelenergy.com/en-ca"
+  },
+  {
+    "model": "AC Single LoadAware 50A (NACS)",
+    "plug": "NACS",
+    "maxAmps": 50,
+    "maxKw": 12.0,
+    "installation": "Hardwired",
+    "loadManagement": "Built-in (CT)",
+    "warrantyYears": 5,
+    "priceCad": 849,
+    "note": "Wired CT sensors + NACS; pre-order ships Jan 15, 2027",
+    "url": "https://store.autelenergy.com/en-ca"
+  },
+  {
+    "model": "MaxiCharger 80A",
+    "plug": "J1772",
+    "maxAmps": 80,
+    "maxKw": 19.2,
+    "installation": "Hardwired",
+    "loadManagement": "None",
+    "warrantyYears": 5,
+    "priceCad": 1199,
+    "note": "Requires 100A circuit for full 80A / 19.2 kW output",
+    "url": "https://store.autelenergy.com/en-ca"
+  }
+]
