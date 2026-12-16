@@ -6,11 +6,11 @@
     "maxAmps": 40,
     "installation": "Plug-in (NEMA 14-50)",
     "hasEthernet": false,
-    "loadManagement": "None (Panel ALM)",
+    "loadManagement": "DLB only",
     "loadManagementFilter": "None",
     "warrantyYears": 3,
     "priceCad": 569,
-    "note": "Entry plug-in option; 25 ft cable",
+    "note": "Plug-in NEMA 14-50P",
     "url": "https://store.autelenergy.com/en-ca/products/ac-lite-home-40a-ev-charger-ca"
   },
   {
@@ -20,11 +20,11 @@
     "maxAmps": 50,
     "installation": "Hardwired",
     "hasEthernet": true,
-    "loadManagement": "ALM Capable (External Meter + CTs)",
+    "loadManagement": "ALM Capable",
     "loadManagementFilter": "ALM Capable (Add-on)",
     "warrantyYears": 3,
     "priceCad": 579,
-    "note": "Supports ALM via external meter + CTs",
+    "note": "",
     "url": "https://store.autelenergy.com/en-ca"
   },
   {
@@ -34,11 +34,11 @@
     "maxAmps": 50,
     "installation": "Hardwired",
     "hasEthernet": true,
-    "loadManagement": "ALM Capable (External Meter + CTs)",
+    "loadManagement": "ALM Capable",
     "loadManagementFilter": "ALM Capable (Add-on)",
     "warrantyYears": 3,
     "priceCad": 780,
-    "note": "Native NACS plug; ALM via external meter + CTs",
+    "note": "Native NACS plug",
     "url": "https://store.autelenergy.com/en-ca"
   },
   {
@@ -48,11 +48,11 @@
     "maxAmps": 50,
     "installation": "Hardwired",
     "hasEthernet": true,
-    "loadManagement": "ALM Capable (External Meter + CTs)",
+    "loadManagement": "ALM Capable",
     "loadManagementFilter": "ALM Capable (Add-on)",
     "warrantyYears": 3,
     "priceCad": 712,
-    "note": "Includes built-in front holster; ALM via external meter + CTs",
+    "note": "",
     "url": "https://store.autelenergy.com/en-ca"
   },
   {
@@ -62,11 +62,11 @@
     "maxAmps": 50,
     "installation": "Hardwired",
     "hasEthernet": false,
-    "loadManagement": "ALM Capable (External Meter + CTs)",
+    "loadManagement": "ALM Capable",
     "loadManagementFilter": "ALM Capable (Add-on)",
     "warrantyYears": 5,
     "priceCad": 609,
-    "note": "Compact housing; 5-year warranty",
+    "note": "",
     "url": "https://store.autelenergy.com/en-ca"
   },
   {
@@ -80,7 +80,7 @@
     "loadManagementFilter": "Built-in ALM",
     "warrantyYears": 5,
     "priceCad": 839,
-    "note": "Direct-wired CTs included (no external meter); ships Jan 15, 2027",
+    "note": "Direct-wired CTs included (ALM built-in); ships Jan 15, 2027",
     "url": "https://store.autelenergy.com/en-ca"
   },
   {
@@ -94,7 +94,7 @@
     "loadManagementFilter": "Built-in ALM",
     "warrantyYears": 5,
     "priceCad": 849,
-    "note": "Direct-wired CTs + NACS; ships Jan 15, 2027",
+    "note": "Direct-wired CTs (ALM built-in) + NACS; ships Jan 15, 2027",
     "url": "https://store.autelenergy.com/en-ca/products/ac-single-ct-50a-12kw-nacs-home-ev-charger-with-dual-ct-ca"
   },
   {
@@ -104,7 +104,7 @@
     "maxAmps": 80,
     "installation": "Hardwired",
     "hasEthernet": true,
-    "loadManagement": "ALM Capable (External Meter + CTs)",
+    "loadManagement": "ALM Capable",
     "loadManagementFilter": "ALM Capable (Add-on)",
     "warrantyYears": 5,
     "priceCad": 1199,
