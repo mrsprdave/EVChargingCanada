@@ -4,7 +4,7 @@
       { "max": null, "rate": 10 }
     ],
 	"note":"Excludes Half-year bonuses",
-   "Tier 1":"10¢", "End":"N/A", "Tier 2":"10¢", "Payout":"qtrly", "Charger":"OCPP", "Cost":"600", "CostNote":"OCPP", "Prov":"all"},
+   "Tier 1":"10¢", "End":"N/A", "Tier 2":"10¢", "Payout":"qtrly", "Charger":"OCPP", "Cost":"600", "CostNote":"OCPP Autel", "Prov":"all"},
   {"Name":"Charging Right Freemium", "PageUrl":"charging-right.html",
       "tiers": [
       { "max": 1000, "rate": 3 },
@@ -29,7 +29,7 @@
    "tiers": [
       { "max": null, "rate": 10 }
     ],
-   "Tier 1":"10¢", "End":"N/A", "Tier 2":"10¢", "Payout":"mthly", "Charger":"OCPP", "Cost":"600", "CostNote":"OCPP", "Prov":"BC MB ON QC NL PE"},
+   "Tier 1":"10¢", "End":"N/A", "Tier 2":"10¢", "Payout":"mthly", "Charger":"OCPP Autel", "Cost":"600", "CostNote":"OCPP", "Prov":"BC MB ON QC NL PE"},
   {"Name":"Clearshot Labs", "PageUrl":"clearshot.html",   
    "tiers": [
       { "max": null, "rate": 10 }
@@ -46,7 +46,7 @@
       { "max": 1500, "rate": 0 },
       { "max": null, "rate": 11 }
     ],
-   "Tier 1":"0", "End":"1500 kWh", "Tier 2":"10¢", "Payout":"ann.", "Charger":"Free", "Prov":"BC"},
+   "Tier 1":"0", "End":"1500 kWh", "Tier 2":"10¢", "Payout":"ann.", "Charger":"Free Autel", "Prov":"BC"},
   {"Name":"EcoWatt", "PageUrl":"ecowatt.html",   
    "tiers": [
       { "max": null, "rate": 12 }
@@ -56,7 +56,7 @@
    "tiers": [
       { "max": null, "rate": 13 }
     ],
-   "Tier 1":"13¢", "End":"N/A", "Tier 2":"13¢", "Payout":"ann.", "Charger":"OCPP", "Cost":"600", "CostNote":"OCPP", "Prov":"all"}, 
+   "Tier 1":"13¢", "End":"N/A", "Tier 2":"13¢", "Payout":"ann.", "Charger":"OCPP Autel", "Cost":"600", "CostNote":"OCPP", "Prov":"all"}, 
   {"Name":"FLO Reward", "PageUrl":"flo.html",   
    "tiers": [
       { "max": null, "rate": 10 }
@@ -133,7 +133,7 @@
       { "max": null, "rate": 12 }
     ],
 	"note":"Autel EVSE only",
-   "Tier 1":"12¢", "End":"N/A", "Tier 2":"12¢", "Payout":"qtrly", "Charger":"OCPP", "Cost":"600", "CostNote":"Autel", "Prov":"NL ON BC"},
+   "Tier 1":"12¢", "End":"N/A", "Tier 2":"12¢", "Payout":"qtrly", "Charger":"OCPP Autel", "Cost":"600", "CostNote":"Autel", "Prov":"NL ON BC"},
      {"Name":"KENI Privilege", "PageUrl":"keni-privilege.html",
        "tiers": [
       { "max": null, "rate": 13 }
@@ -202,7 +202,7 @@
     ]
   },
   "note":"Vary by Province",
-  "Tier 1":"13¢", "End":"N/A", "Tier 2":"13¢", "Payout":"ann.", "Charger":"OCPP, Tesla, Buy", "Cost":"600", "CostNote":"OCPP", "Prov":"all"},   
+  "Tier 1":"13¢", "End":"N/A", "Tier 2":"13¢", "Payout":"ann.", "Charger":"OCPP, Tesla, Buy, Autel", "Cost":"600", "CostNote":"OCPP", "Prov":"all"},   
   {"Name":"Soneil Spark", "PageUrl":"soneil-spark.html",
        "tiers": [
       { "max": 1250, "rate": 6 },
@@ -236,5 +236,5 @@
       }
     ],
 	"note":"Bonus projected through Jan.",
-   "Tier 1":"18¢", "End":"N/A", "Tier 2":"18¢", "Payout":"ann.", "Charger":"Tesla", "Cost":"815", "CostNote":"Tesla", "Prov":"all"}
+   "Tier 1":"18¢", "End":"N/A", "Tier 2":"18¢", "Payout":"ann.", "Charger":"Tesla, OCPP, Autel", "Cost":"815", "CostNote":"Tesla", "Prov":"all"}
 ]
