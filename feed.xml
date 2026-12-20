@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/">
     <title>EVCC (staging)</title>
-    <link href="https://evcc-staging.d-edgcumbe.workers.dev/feed.xml" rel="self" />
-    <link href="https://evcc-staging.d-edgcumbe.workers.dev" />
+    <link href="https://mrsprdave.github.io/evcc-staging/feed.xml" rel="self" />
+    <link href="https://mrsprdave.github.io/evcc-staging" />
     <updated>1969-12-31T19:00:00-05:00</updated>
     <author>
         <name>Dave</name>
     </author>
-    <id>https://evcc-staging.d-edgcumbe.workers.dev</id>
+    <id>https://mrsprdave.github.io/evcc-staging</id>
 
 </feed>
