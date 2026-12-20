@@ -1,3 +1,3 @@
 User-agent: *
 Disallow:
-Sitemap: https://mrsprdave.github.io/evcc-staging/sitemap.xml
+Sitemap: https://evcc-staging.d-edgcumbe.workers.dev/sitemap.xml
