@@ -1,3 +1,3 @@
 User-agent: *
 Disallow:
-Sitemap: https://evchargingcanada.ca/sitemap.xml
+Sitemap: https://staging-evchargingcanada.d-edgcumbe.workers.dev/sitemap.xml
