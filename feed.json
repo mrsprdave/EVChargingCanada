@@ -1,9 +1,9 @@
 {
     "version": "https://jsonfeed.org/version/1",
-    "title": "EVCC (staging)",
+    "title": "EV Charging Canada",
     "description": "",
-    "home_page_url": "https://mrsprdave.github.io/evcc-staging",
-    "feed_url": "https://mrsprdave.github.io/evcc-staging/feed.json",
+    "home_page_url": "https://evchargingcanada.ca",
+    "feed_url": "https://evchargingcanada.ca/feed.json",
     "user_comment": "",
     "author": {
         "name": "Dave"
