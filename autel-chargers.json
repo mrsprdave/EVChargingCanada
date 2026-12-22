@@ -78,7 +78,7 @@
     "url": "https://store.autelenergy.com/en-ca/products/ac-single-charger-50a-ev-charger-ca?ref=evchargingcanada"
   },
   {
-    "model": "AC Single CT / LoadAware 50A (J1772)",
+    "model": "AC Single LoadAware 50A (J1772)",
     "plug": "J1772",
     "maxKw": 12.0,
     "maxAmps": 50,
@@ -94,7 +94,7 @@
     "url": "https://store.autelenergy.com/en-ca/products/ac-single-ct-50a-12kw-home-ev-charger-with-dual-ct-ca?ref=evchargingcanada"
   },
   {
-    "model": "AC Single CT / LoadAware 50A (NACS)",
+    "model": "AC Single LoadAware 50A (NACS)",
     "plug": "NACS",
     "maxKw": 12.0,
     "maxAmps": 50,
