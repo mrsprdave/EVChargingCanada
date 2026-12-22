@@ -11,6 +11,7 @@
     "warrantyYears": 3,
     "priceCad": 600,
     "note": "",
+	"freeRfidEndDate": "2026-12-25",
 	"freeRfidCards": true,
     "url": "https://store.autelenergy.com/en-ca/products/ac-lite-home-40a-ev-charger-ca?ref=evchargingcanada"
   },
@@ -26,6 +27,8 @@
     "warrantyYears": 3,
     "priceCad": 579,
     "note": "",
+	"freeRfidEndDate": "2026-12-25",
+	"freeRfidCards": true,
     "url": "https://store.autelenergy.com/en-ca/products/ac-lite-home-50a-ev-charger-ca?ref=evchargingcanada"
   },
   {
@@ -40,6 +43,8 @@
     "warrantyYears": 3,
     "priceCad": 780,
     "note": "Native NACS plug",
+	"freeRfidEndDate": "2026-12-25",
+	"freeRfidCards": true,
     "url": "https://store.autelenergy.com/en-ca/products/ac-lite-home-50a-ev-charger-ca?variant=49816851382592&ref=evchargingcanada"
   },
   {
@@ -54,6 +59,8 @@
     "warrantyYears": 3,
     "priceCad": 699,
     "note": "",
+	"freeRfidEndDate": "2026-12-25",
+	"freeRfidCards": true,
     "url": "https://store.autelenergy.com/en-ca/products/ac-elite-home-50a-ev-charger-ca?ref=evchargingcanada"
   },
   {
@@ -82,6 +89,8 @@
     "warrantyYears": 5,
     "priceCad": 839,
     "note": "Direct-wired CTs included (ALM built-in); ships Jan 15, 2027",
+	"freeRfidEndDate": "2026-12-25",
+	"freeRfidCards": true,
     "url": "https://store.autelenergy.com/en-ca/products/ac-single-ct-50a-12kw-home-ev-charger-with-dual-ct-ca?ref=evchargingcanada"
   },
   {
@@ -96,6 +105,8 @@
     "warrantyYears": 5,
     "priceCad": 849,
     "note": "Direct-wired CTs (ALM built-in) + NACS; ships Jan 15, 2027",
+	"freeRfidEndDate": "2026-12-25",
+	"freeRfidCards": true,
     "url": "https://store.autelenergy.com/en-ca/products/ac-single-ct-50a-12kw-nacs-home-ev-charger-with-dual-ct-ca?ref=evchargingcanada"
   },
   {
