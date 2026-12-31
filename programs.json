@@ -50,7 +50,7 @@
 	"promotions": [
       {
         "name": "2027 Rates",
-        "startDate": "2027-01-01",
+        "startDate": "2026-12-31",
         "endDate": "2027-12-31",
         "tiers": [
           { "max": 1500, "rate": 10 },
